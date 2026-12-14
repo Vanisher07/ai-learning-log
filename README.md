@@ -1,22 +1,22 @@
-# ai-learning-log
-My verified path through free AI certifications: notes, code and projects.
 # AI Learning Log — Santosh
 
 Cybersecurity student at VU working through free AI certifications,
-building a project at every level.
+building a real project at every level.
 
-## Study schedule
-- Mon 7–9pm,Tue 7–8pm, Wed 7–8pm,Thu 7-9pm, fri 7–9pm , Sun 7–9pm 
+## Certification ladder
+- **Level 0 — Setup:** public repo, accounts, study schedule
+- **Level 1 — Foundations:** Google Gen AI Fundamentals, IBM SkillsBuild AI Fundamentals, Elements of AI
+- **Level 2 — Using AI properly:** Anthropic Academy (AI Fluency, Claude 101, Claude API, MCP)
+- **Level 3 — Hands-on ML:** Kaggle Intro + Intermediate ML, Titanic competition
+- **Level 4 — AI agents:** Hugging Face Agents Course → Jarvis v1
+- **Level 5 — AI security:** PortSwigger LLM attacks, OWASP LLM Top 10, attack/defend Jarvis
 
-## The ladder
-| Level | Focus | Status |
+## Weekly Study Schedule (10 hrs/week)
+| Day | Time | Hours |
 |---|---|---|
-| 0 | Setup | In progress |
-| 1 | Foundations (Google, IBM, Elements of AI) | Locked |
-| 2 | Using AI properly (Anthropic Academy) | Locked |
-| 3 | Hands-on ML (Kaggle) | Locked |
-| 4 | AI agents (Hugging Face) → Jarvis v1 | Locked |
-| 5 | AI security (PortSwigger, OWASP LLM) | Locked |
-
-## Folders
-One folder per level, with notes and code.
+| Monday | 7–9 pm | 2 |
+| Tuesday | 7–8 pm | 1 |
+| Wednesday | 7–8 pm | 1 |
+| Thursday | 7–9 pm | 2 |
+| Friday | 7–9 pm | 2 |
+| Sunday | 7–9 pm | 2 |
